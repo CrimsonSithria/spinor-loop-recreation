@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pt
+*.safetensors
+*.gguf
+*.bin
+*.mp4
+.DS_Store
+*.o
+a.out
